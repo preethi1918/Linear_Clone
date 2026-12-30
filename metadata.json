@@ -1,0 +1,6 @@
+{
+  "name": "Linear Clone",
+  "description": "Linear Clone — a clean, keyboard-first project management and issue-tracking workspace built by Team TriNex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
